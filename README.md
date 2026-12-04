@@ -38,6 +38,7 @@ Assistentes de IA que entendem e respondem bem em português.
 - [LangChain](https://www.langchain.com) — Framework para criar aplicações com LLMs.
 - [LlamaIndex](https://www.llamaindex.ai) — Conecte seus dados a LLMs (RAG).
 - [OpenRouter](https://openrouter.ai) — Uma API única para acessar dezenas de modelos.
+- [Kliv](https://kliv.dev/pt) — Crie aplicativos web descrevendo o que você quer; vem com banco de dados, login, pagamentos e hospedagem. Site em português.
 
 ## 🎓 Cursos e Trilhas de Aprendizado
 
