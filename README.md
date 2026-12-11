@@ -36,6 +36,7 @@ Assistentes de IA que entendem e respondem bem em português.
 - [Cursor](https://cursor.com) — Editor de código com IA integrada.
 - [Ollama](https://ollama.com) — Rode modelos de IA localmente na sua máquina.
 - [LangChain](https://www.langchain.com) — Framework para criar aplicações com LLMs.
+- [Fish Voice Português](https://fishvoices.com/pt) — Estúdio gratuito no navegador para síntese de voz natural (TTS) em português e biblioteca comunitária de vozes para criadores e devs.
 - [LlamaIndex](https://www.llamaindex.ai) — Conecte seus dados a LLMs (RAG).
 - [OpenRouter](https://openrouter.ai) — Uma API única para acessar dezenas de modelos.
 
