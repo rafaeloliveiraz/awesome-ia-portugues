@@ -38,6 +38,7 @@ Assistentes de IA que entendem e respondem bem em português.
 - [LangChain](https://www.langchain.com) — Framework para criar aplicações com LLMs.
 - [LlamaIndex](https://www.llamaindex.ai) — Conecte seus dados a LLMs (RAG).
 - [OpenRouter](https://openrouter.ai) — Uma API única para acessar dezenas de modelos.
+- [QCode](https://qcode.cc/pt) — Serviço de API independente para Claude Code, Codex CLI, Gemini CLI, Cursor e Cline: uma chave para Claude, GPT e outros modelos (lista em qcode.cc/models), com site em português. Pago, a partir de US$ 9 por 30 dias; sem vínculo com Anthropic, OpenAI ou Google.
 
 ## 🎓 Cursos e Trilhas de Aprendizado
 
