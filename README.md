@@ -32,6 +32,7 @@ Assistentes de IA que entendem e respondem bem em português.
 ## 🛠️ Ferramentas para Desenvolvedores
 
 - [Agent Coordinator](https://github.com/alanhoff/agent-coordinator) — Skill do Codex instalada na conta do usuário para organizar trabalhos complexos em fluxos delimitados, com estado local versionado e reconciliação antes de tentar novamente; requer Python 3.11 ou mais recente, e agentes especialistas são opcionais.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/blob/main/locales/pt/README.md) — Diretório médico e nutricional aberto em 15 idiomas (com guia em português) sob CC BY 4.0, acompanhado de 5 Agent Skills (`SKILL.md`), servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`) e 16 calculadoras clínicas principais (41 no total) executadas localmente no navegador.
 - [GitHub Copilot](https://github.com/features/copilot) — Autocompletar de código com IA dentro do editor.
 - [Cursor](https://cursor.com) — Editor de código com IA integrada.
 - [Ollama](https://ollama.com) — Rode modelos de IA localmente na sua máquina.
