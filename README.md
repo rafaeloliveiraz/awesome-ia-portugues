@@ -39,6 +39,7 @@ Assistentes de IA que entendem e respondem bem em português.
 - [Fish Voice Português](https://fishvoices.com/pt) — Estúdio gratuito no navegador para síntese de voz natural (TTS) em português e biblioteca comunitária de vozes para criadores e devs.
 - [LlamaIndex](https://www.llamaindex.ai) — Conecte seus dados a LLMs (RAG).
 - [OpenRouter](https://openrouter.ai) — Uma API única para acessar dezenas de modelos.
+- [superblood](https://github.com/yanstd888/superblood) — Harness de agente de programação open source (MIT) com controle de cota, fallback em respostas 429, scope-lock por tarefa, redação de segredos e supervisão pelo Telegram. Pré-alfa.
 - [Kliv](https://kliv.dev/pt) — Crie aplicativos web descrevendo o que você quer; vem com banco de dados, login, pagamentos e hospedagem. Site em português.
 
 ## 🎓 Cursos e Trilhas de Aprendizado
